@@ -1,0 +1,28 @@
+{
+  "name": "mind",
+  "version": "0.1.0",
+  "description": "Local semantic memory for your AI ecosystem — indexes notes with Ollama embeddings, exposes MCP + REST API",
+  "type": "module",
+  "bin": {
+    "mind": "./bin/mind.js"
+  },
+  "scripts": {
+    "dev": "node --experimental-sqlite --import tsx/esm src/cli.ts",
+    "build": "tsc",
+    "start": "node --experimental-sqlite dist/cli.js"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "chokidar": "^3.6.0",
+    "commander": "^12.1.0",
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "express": "^4.21.0",
+    "ora": "^8.1.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "~5.7.0"
+  }
+}
